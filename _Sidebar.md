@@ -4,3 +4,5 @@
 * [Home](https://github.com/SoftEng701-Group5/assignment1/wiki)
 
 * [Application Features](https://github.com/SoftEng701-Group5/assignment1/wiki/Application-Features)
+
+* [Member Contributions](https://github.com/SoftEng701-Group5/assignment1/wiki/Member-Contributions)
