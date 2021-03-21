@@ -1,0 +1,134 @@
+Our team split into the following subgroups to work on individual features:
+
+### Login/Sign Up
+###### Components:
+- Username entry field
+- Password entry field
+- Login button
+- Signup button
+- Signup box - username, password
+
+###### Functionality:
+- Valid login -> redirect to dashboard/welcome page
+- Invalid login -> display error message
+
+###### Developers:
+
+|  Name  | Contributions  |
+| ------------ | ------------ |
+|  [Jesse Zeng](https://github.com/jzen349) | enter your contributions here  |
+|  [Max Gurr ](https://github.com/Angstylemon)| enter your contributions here   |
+
+### Welcome dashboard:
+###### Components:
+- Friendly welcome block
+- Today's tasks
+- Background, logo
+- Current date + time
+- 'Not you? Logout' button
+
+###### Developers:
+
+|  Name  | Contributions  |
+| ------------ | ------------ |
+|  [Isaac Rebello](https://github.com/ireb15) | enter your contributions here  |
+|  [Yuno Oh ](https://github.com/yuno99825)| enter your contributions here   |
+|  [Xinyi Guo](https://github.com/xinyi98)| enter your contributions here   |
+
+### Homepage/Assets/Navigation:
+###### Components:
+- Background
+- Navigation bar
+- Fonts
+- Shared styles
+- Homepage
+
+###### Developers:
+|  Name  | Contributions  |
+| ------------ | ------------ |
+|  [Francis Lee](https://github.com/M-Stable) | enter your contributions here  |
+|  [Tushar Thakur ](thakurtushar02)| enter your contributions here   |
+
+### Timer Modal:
+###### Components:
+- Fullscreen timer modal 
+- Work time/Break time indicator
+- Task name
+- Time left
+- Pause/Stop
+
+###### Developers:
+|  Name  | Contributions  |
+| ------------ | ------------ |
+|  [Jordyn Evans  ](https://github.com/jeva126) | enter your contributions here  |
+|  [Kenny Tang  ](https://github.com/kennyt12237)| enter your contributions here   |
+
+### Trello Tasklist View:
+###### Components
+Boards:
+- Backlog
+- Today's tasks
+- Todo
+- Week's tasks
+- Small user profile pic in the corner which brings up a dropdown option to log out when clicked
+
+###### Functionality
+- Add new tasks / sub tasks
+- Move tasks 
+- Edit tasks 
+
+###### Developers:
+|  Name  | Contributions  |
+| ------------ | ------------ |
+|  [Tessa Gush](https://github.com/TessaGush) | enter your contributions here  |
+|  [Sarah Trenberth ](https://github.com/saaaaraaaah)| enter your contributions here   |
+|  [Ingemar Watt  ](https://github.com/IngemarWatt)| enter your contributions here   |
+|  [Harrison Warahi ](https://github.com/hwar042)| enter your contributions here   |
+
+### New task:
+###### Features:
+- Name
+- Description
+- Start date
+- End date
+- Label
+
+###### Functionality:
+- Add
+- Cancel
+
+###### Developers:
+|  Name  | Contributions  |
+| ------------ | ------------ |
+|  [Alexander Bell](https://github.com/brickahax64) | enter your contributions here |
+|  [Gurpreet Singh  ](https://github.com/gsin387)| enter your contributions here |
+
+### Firebase + Demo:
+###### Features:
+- Integrate Firebase with app
+
+###### Functionality:
+- CRUD for tasks
+- User signup and authentication with Firebase
+- Provide data class details (e.g. method signatures available that others can use to get/update tasks, etc.)
+
+###### Demo
+- Prepare slides and presentation for demo
+
+###### Developers:
+|  Name  | Contributions  |
+| ------------ | ------------ |
+|  [Daniel Kim](https://github.com/yungikim1999) | enter your contributions here |
+|  [Dong-Mei Lim ](https://github.com/dongmeilim)| <ul><li>Peer programmed Firebase features with Daniel Kim</li><li>Modified functions as required by other subgroups</li><li>Member Contributions Wiki</li><li>Contributed to demo slides</li></ul>|
+
+### CI/CD + Testing:
+###### Functionality
+- Testing framework
+- Cypress
+- Basic Jest set up
+
+###### Developers:
+|  Name  | Contributions  |
+| ------------ | ------------ |
+|  [ Lucas Gao](https://github.com/lucas2005gao) | enter your contributions here |
+|  [Daniel Dowling](https://github.com/DanielDowling999)| enter your contributions here |
