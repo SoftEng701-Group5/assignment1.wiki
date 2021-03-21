@@ -40,7 +40,7 @@ Our team split into the following subgroups to work on individual features:
 | ------------ | ------------ |
 |  [Isaac Rebello](https://github.com/ireb15) | enter your contributions here  |
 |  [Yuno Oh ](https://github.com/yuno99825)| enter your contributions here   |
-|  [Xinyi Guo](https://github.com/xinyi98)| enter your contributions here   |
+|  [Xinyi Guo](https://github.com/xinyi98)| Today's tasks component   |
 
 ### Homepage/Assets/Navigation:
 ###### Components:
