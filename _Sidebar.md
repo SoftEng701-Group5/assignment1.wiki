@@ -3,4 +3,4 @@
 
 * [Home](https://github.com/SoftEng701-Group5/assignment1/wiki)
 
-* [Home](https://github.com/SoftEng701-Group5/assignment1/wiki)
+* [Application Features](https://github.com/SoftEng701-Group5/assignment1/wiki/Application-Features)
