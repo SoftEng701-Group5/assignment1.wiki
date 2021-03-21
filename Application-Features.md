@@ -1,3 +1,2 @@
-# <ins>Application Features</ins>
+# <ins>Login/Sign-up Feature</ins>
 
-## Login/Sign-up
