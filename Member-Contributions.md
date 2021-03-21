@@ -1,23 +1,30 @@
 Our team split into the following subgroups to work on individual features:
 
 ### Login/Sign Up
-###### Components:
-- Username entry field
+###### Login:
+- Email entry field
 - Password entry field
 - Login button
-- Signup button
-- Signup box - username, password
-
-###### Functionality:
+- Link to signup page
 - Valid login -> redirect to dashboard/welcome page
 - Invalid login -> display error message
+
+###### Signup:
+- First name entry field
+- Last name entry field
+- Email entry field
+- Password entry field
+- Signup button
+- Link to login page
+- Valid signup -> redirect to login
+- Invalid signup -> display error message
 
 ###### Developers:
 
 |  Name  | Contributions  |
 | ------------ | ------------ |
-|  [Jesse Zeng](https://github.com/jzen349) | enter your contributions here  |
-|  [Max Gurr ](https://github.com/Angstylemon)| enter your contributions here   |
+|  [Jesse Zeng](https://github.com/jzen349) | Login page components & background |
+|  [Max Gurr ](https://github.com/Angstylemon)| Project setup, SignUp page components & background, signup/login functionality |
 
 ### Welcome dashboard:
 ###### Components:
