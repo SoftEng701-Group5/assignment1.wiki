@@ -70,7 +70,7 @@ Our team split into the following subgroups to work on individual features:
 |  [Jordyn Evans  ](https://github.com/jeva126) | enter your contributions here  |
 |  [Kenny Tang  ](https://github.com/kennyt12237)| enter your contributions here   |
 
-### Trello Tasklist View:
+### Task List Board View:
 ###### Components
 Boards:
 - Backlog
