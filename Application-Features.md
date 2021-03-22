@@ -19,8 +19,12 @@ SignUp:
 ## Navigation Bar
 - placeholder
 
-## Tasklist View
-- placeholder
+## Task List Board View
+- There are three columns on the board (Backlog, In Progress & Today's Tasks) where tasks are displayed
+- Each task can be checked to mark its done and expanded to display it's subtasks
+- Tasks can be dragged within their column and across to the different columns
+- The columns can be sorted alphabetically or by date (oldest or newest first)
+- Users are able to add additional tasks  
 
 ## Adding New Task
 - placeholder
