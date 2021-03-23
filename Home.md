@@ -21,3 +21,4 @@ Welcome to the assignment1 wiki!
 | Jesse Zeng          | [jzen349](https://github.com/jzen349)                   |
 | Sarah Trenberth     | [saaaaraaaah](https://github.com/saaaaraaaah)           |
 | Jordyn Evans        | [jeva126](https://github.com/jeva126)                   |
+| Harrison Warahi     | [hwar042](https://github.com/hwar042)                   |
