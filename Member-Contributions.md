@@ -90,7 +90,7 @@ Boards:
 |  [Tessa Gush](https://github.com/TessaGush) | enter your contributions here  |
 |  [Sarah Trenberth ](https://github.com/saaaaraaaah)| enter your contributions here   |
 |  [Ingemar Watt  ](https://github.com/IngemarWatt)| enter your contributions here   |
-|  [Harrison Warahi ](https://github.com/hwar042)| enter your contributions here   |
+|  [Harrison Warahi ](https://github.com/hwar042)| Inital page styling, added background image   |
 
 ### New task:
 ###### Features:
