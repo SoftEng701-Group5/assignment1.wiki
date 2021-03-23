@@ -27,7 +27,9 @@ SignUp:
 - Users are able to add additional tasks  
 
 ## Adding New Task
-- placeholder
+- Using the "+" button that is present on multiple screens, the user can add a new task to the system
+- On the pop-up, the user can set the name, label, description, start and end dates on the newly created task
+- The added task is automatically sent to firebase and is stored on the users account for future use
 
 ## Starting task(Timer)
 - placeholder
