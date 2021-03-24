@@ -64,6 +64,7 @@ Our team split into the following subgroups to work on individual features:
 |  [Francis Lee](https://github.com/M-Stable) | enter your contributions here  |
 |  [Tushar Thakur ](https://github.com/thakurtushar02)| Project setup, global task component   |
 |  [Yuno Oh ](https://github.com/yuno99825)|  Project setup, global task component  |
+|  [Max Gurr ](https://github.com/Angstylemon)|  Global TextInput component, global button component, navbar component  |
 
 ### Timer Modal:
 ###### Components:
