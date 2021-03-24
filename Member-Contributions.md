@@ -40,7 +40,7 @@ Our team split into the following subgroups to work on individual features:
 |  [Isaac Rebello](https://github.com/ireb15) | Page layout and placeholder components  |
 |  [Yuno Oh ](https://github.com/yuno99825)| Current task display, current task timer display, current task timer configuration panel, Today's tasks, functionality and styling of page  |
 |  [Tushar Thakur ](https://github.com/thakurtushar02)| Current task display, current task timer display, current task timer configuration panel, Today's tasks, functionality and styling of page  |
-|  [Xinyi Guo](https://github.com/xinyi98)| Today's tasks component   |
+|  [Xinyi Guo](https://github.com/xinyi98)| Today's tasks component, firebase integration   |
 
 ### Homepage/Assets/Navigation/Global components:
 ###### Homepage:
