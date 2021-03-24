@@ -128,7 +128,7 @@ Boards:
 |  Name  | Contributions  |
 | ------------ | ------------ |
 |  [Alexander Bell](https://github.com/brickahax64) | enter your contributions here |
-|  [Gurpreet Singh  ](https://github.com/gsin387)| created the modal component and the basic layout of the new task component|
+|  [Gurpreet Singh  ](https://github.com/gsin387)| Created the modal component and the basic layout and function calls of the new task component|
 
 ### Firebase + Demo:
 ###### Features:
