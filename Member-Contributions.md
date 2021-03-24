@@ -28,21 +28,28 @@ Our team split into the following subgroups to work on individual features:
 
 ### Welcome dashboard:
 ###### Components:
-- Friendly welcome block
 - Today's tasks
-- Background, logo
-- Current date + time
-- 'Not you? Logout' button
+- Current task display
+- Current task timer display
+- Current task timer configuration panel
 
 ###### Developers:
 
 |  Name  | Contributions  |
 | ------------ | ------------ |
 |  [Isaac Rebello](https://github.com/ireb15) | Page layout and placeholder components  |
-|  [Yuno Oh ](https://github.com/yuno99825)| enter your contributions here   |
+|  [Yuno Oh ](https://github.com/yuno99825)| Current task display, current task timer display, current task timer configuration panel, functionality and styling of page  |
+|  [Tushar Thakur ](https://github.com/thakurtushar02)| Current task display, current task timer display, current task timer configuration panel, functionality and styling of page  |
 |  [Xinyi Guo](https://github.com/xinyi98)| Today's tasks component   |
 
 ### Homepage/Assets/Navigation:
+###### Homepage:
+- Friendly welcome block
+- Today's tasks
+- Background, logo
+- Current date + time
+- 'Not you? Logout' button
+
 ###### Components:
 - Background
 - Navigation bar
