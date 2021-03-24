@@ -2,10 +2,10 @@
 Login:
 - Inputs for email and password (password is hidden)
 - Link to sign up page
-- Clicking login button sends inputs to firebase login method
-- On successful login, user is redirected to home page
+- Clicking the login button sends inputs to firebase login method
+- On successful login, the user is redirected to the home page
 - On unsuccessful login, an "Invalid Login" alert is displayed
-- If any inputs are blank, user is notified through placeholder text in these inputs
+- If any inputs are blank, the user will be notified through placeholder text in these inputs
 
 SignUp:
 - Sign up with name, email, password
@@ -29,7 +29,9 @@ SignUp:
 - Link to the dashboard
 
 ## Dashboard
-- placeholder
+- Shows a list of today's tasks.
+- Clicking on a task from the "Today's tasks" list to view its relative information.
+- Using the "+" button to create new tasks
 
 Adding New Task:
 - Using the "+" button that is present on multiple screens, the user can add a new task to the system
@@ -37,8 +39,8 @@ Adding New Task:
 - The added task is automatically sent to firebase and is stored on the users account for future use
 
 Starting task (Timer):
-- placeholder
-
+- Clicking the green "start" button to start the timer
+- The default setting for work interval and break interval is 25 minutes and 5 minutes respectively. This can be changed by clicking the setting button  
 
 
 ## Task List Board View
