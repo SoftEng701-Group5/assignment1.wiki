@@ -4,7 +4,7 @@ Our team split into the following subgroups to work on individual features:
 
 |  Name  | Contributions  |
 | ------------ | ------------ |
-|  [Francis Lee](https://github.com/M-Stable) | Designed pages + components |
+|  [Francis Lee](https://github.com/M-Stable) | Designed all pages + components |
 
 ### Login/Sign Up
 ###### Login:
