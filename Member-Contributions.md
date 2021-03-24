@@ -38,7 +38,7 @@ Our team split into the following subgroups to work on individual features:
 
 |  Name  | Contributions  |
 | ------------ | ------------ |
-|  [Isaac Rebello](https://github.com/ireb15) | enter your contributions here  |
+|  [Isaac Rebello](https://github.com/ireb15) | Page layout and placeholder components  |
 |  [Yuno Oh ](https://github.com/yuno99825)| enter your contributions here   |
 |  [Xinyi Guo](https://github.com/xinyi98)| Today's tasks component   |
 
