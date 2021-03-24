@@ -19,6 +19,7 @@ SignUp:
 - Greets the user based on the time of day (e.g Good Morning when it's before 1200)
 - Shows today's tasks
 - Shows the time and date
+- Link to the dashboard
 
 ## Dashboard
 - placeholder
@@ -42,7 +43,7 @@ SignUp:
 - On the pop-up, the user can set the name, label, description, start and end dates on the newly created task
 - The added task is automatically sent to firebase and is stored on the users account for future use
 
-## Starting task(Timer)
+## Starting task (Timer)
 - placeholder
 
   
