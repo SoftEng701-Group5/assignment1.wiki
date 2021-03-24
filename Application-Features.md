@@ -29,27 +29,26 @@ SignUp:
 - Link to the dashboard
 
 ## Dashboard
-- Shows a list of today's tasks.
+- Shows a list of today's tasks
 - Clicking on a task from the "Today's tasks" list to view its relative information.
 - Using the "+" button to create a new task
-
-Adding New Task:
-- Using the "+" button that is present on multiple screens, the user can add a new task to the system
-- On the pop-up, the user can set the name, label, description, start and end dates on the newly created task
-- The added task is automatically sent to firebase and is stored on the users account for future use
 
 Starting task (Timer):
 - Clicking the green "start" button to start the timer
 - The default setting for work interval and break interval is 25 minutes and 5 minutes respectively. This can be modified by clicking the setting button 
-- Clicking the expand button to enter the fullscreen timer modal.
-
+- Clicking the expand button to enter the fullscreen timer modal
 
 ## Task List Board View
 - There are three columns on the board (Backlog, In Progress & Today's Tasks) where tasks are displayed
-- Each task can be checked to mark it done and expanded to display its subtasks
+- Each task can be checked to mark it's done and expanded to display its subtasks
 - Tasks can be dragged within their column and across to the different columns
 - The columns can be sorted alphabetically or by date (oldest or newest first)
-- Users are able to add additional tasks by clicking the "+" button at the bottom of the columns. 
+- Users are able to add additional tasks by clicking the "+" button at the bottom of the backlog column
+
+## Adding New Task:
+- Using the "+" button that is present on multiple screens, the user can add a new task to the system
+- On the pop-up, the user can set the name, label, description, start and end dates on the newly created task
+- The added task is automatically sent to firebase and is stored on the users account for future use
 
 
 
