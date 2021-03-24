@@ -1,5 +1,11 @@
 Our team split into the following subgroups to work on individual features:
 
+### Design
+
+|  Name  | Contributions  |
+| ------------ | ------------ |
+|  [Francis Lee](https://github.com/M-Stable) | Designed pages + components |
+
 ### Login/Sign Up
 ###### Login:
 - Email entry field
@@ -38,6 +44,7 @@ Our team split into the following subgroups to work on individual features:
 |  Name  | Contributions  |
 | ------------ | ------------ |
 |  [Isaac Rebello](https://github.com/ireb15) | Page layout and placeholder components  |
+|  [Francis Lee](https://github.com/M-Stable) | Layout  |
 |  [Yuno Oh ](https://github.com/yuno99825)| Current task display, current task timer display, current task timer configuration panel, Today's tasks, functionality and styling of page  |
 |  [Tushar Thakur ](https://github.com/thakurtushar02)| Current task display, current task timer display, current task timer configuration panel, Today's tasks, functionality and styling of page  |
 |  [Xinyi Guo](https://github.com/xinyi98)| Today's tasks component, firebase integration   |
@@ -61,7 +68,7 @@ Our team split into the following subgroups to work on individual features:
 ###### Developers:
 |  Name  | Contributions  |
 | ------------ | ------------ |
-|  [Francis Lee](https://github.com/M-Stable) | enter your contributions here  |
+|  [Francis Lee](https://github.com/M-Stable) | Navbar, Icon + pictures imports, Homepage, global button components, Font setup, global background, global task component  |
 |  [Tushar Thakur ](https://github.com/thakurtushar02)| Project setup, global task component   |
 |  [Yuno Oh ](https://github.com/yuno99825)|  Project setup, global task component  |
 |  [Max Gurr ](https://github.com/Angstylemon)|  Global TextInput component, global button component, navbar fixes  |
@@ -81,6 +88,7 @@ Our team split into the following subgroups to work on individual features:
 |  [Kenny Tang  ](https://github.com/kennyt12237)| <ul><li>Peer programmed the timer modal with Jordy Evans </li> <li>Worked on the timer portion of the timer modal: task name, timer, pause/stop, and resize</li></ul>|
 |  [Tushar Thakur ](https://github.com/thakurtushar02)| Styling, integration with dashboard   |
 |  [Yuno Oh ](https://github.com/yuno99825)|  Styling, integration with dashboard  |
+|  [Francis Lee](https://github.com/M-Stable) | Styling  |
 
 ### Task List Board View:
 ###### Components
