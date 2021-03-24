@@ -15,6 +15,13 @@ SignUp:
 - On unsuccessful signup, an error alert is displayed
 - If any inputs are blank, user is notified through placeholder text in these inputs
 
+## Navigation Bar
+- Contains the buttons/links to navigate through the app
+- The current page will have an orange box around the corresponding icon
+- The nav-bar scales with height
+- Contains the user profile image (no way to set it yet - maybe with Google) and when hovered on has the logout and user settings buttons
+- Currently only one nav-bar for desktop and does not hide on small/mobile devices
+
 ## Home Screen
 - Greets the user based on the time of day (e.g Good Morning when it's before 1200)
 - Shows today's tasks
@@ -24,26 +31,23 @@ SignUp:
 ## Dashboard
 - placeholder
 
-## Navigation Bar
-- Contains the buttons/links to navigate through the app
-- The current page will have an orange box around the corresponding icon
-- The nav-bar scales with height
-- Contains the user profile image (no way to set it yet - maybe with Google) and when hovered on has the logout and user settings buttons
-- Currently only one nav-bar for desktop and does not hide on small/mobile devices
-
-## Task List Board View
-- There are three columns on the board (Backlog, In Progress & Today's Tasks) where tasks are displayed
-- Each task can be checked to mark its done and expanded to display it's subtasks
-- Tasks can be dragged within their column and across to the different columns
-- The columns can be sorted alphabetically or by date (oldest or newest first)
-- Users are able to add additional tasks  
-
-## Adding New Task
+Adding New Task:
 - Using the "+" button that is present on multiple screens, the user can add a new task to the system
 - On the pop-up, the user can set the name, label, description, start and end dates on the newly created task
 - The added task is automatically sent to firebase and is stored on the users account for future use
 
-## Starting task (Timer)
+Starting task (Timer):
 - placeholder
+
+
+
+## Task List Board View
+- There are three columns on the board (Backlog, In Progress & Today's Tasks) where tasks are displayed
+- Each task can be checked to mark it done and expanded to display its subtasks
+- Tasks can be dragged within their column and across to the different columns
+- The columns can be sorted alphabetically or by date (oldest or newest first)
+- Users are able to add additional tasks  
+
+
 
   
