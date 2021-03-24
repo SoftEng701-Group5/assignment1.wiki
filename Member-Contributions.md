@@ -145,7 +145,7 @@ Boards:
 ###### Developers:
 |  Name  | Contributions  |
 | ------------ | ------------ |
-|  [Daniel Kim](https://github.com/yungikim1999) | enter your contributions here |
+|  [Daniel Kim](https://github.com/yungikim1999) | <ul><li>Peer programmed Firebase features with Dong-Mei Lim</li><li>Modified functions as required by other subgroups</li><li>Contributed to demo slides</li></ul> |
 |  [Dong-Mei Lim ](https://github.com/dongmeilim)| <ul><li>Peer programmed Firebase features with Daniel Kim</li><li>Modified functions as required by other subgroups</li><li>Member Contributions Wiki</li><li>Contributed to demo slides</li></ul>|
 
 ### CI/CD + Testing:
