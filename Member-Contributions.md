@@ -77,7 +77,7 @@ Our team split into the following subgroups to work on individual features:
 |  Name  | Contributions  |
 | ------------ | ------------ |
 |  [Jordyn Evans  ](https://github.com/jeva126) | enter your contributions here  |
-|  [Kenny Tang  ](https://github.com/kennyt12237)| enter your contributions here   |
+|  [Kenny Tang  ](https://github.com/kennyt12237)| <ul><li>Peer programmed the timer modal with Jordy Evans </li> <li>Worked on the timer portion of the timer modal: task name, timer, pause/stop, and resize</li></ul>|
 
 ### Task List Board View:
 ###### Components
