@@ -26,7 +26,7 @@ Our team split into the following subgroups to work on individual features:
 |  [Jesse Zeng](https://github.com/jzen349) | Login page components & background |
 |  [Max Gurr ](https://github.com/Angstylemon)| Project setup, SignUp page components & background, signup/login functionality |
 
-### Welcome dashboard:
+### Dashboard:
 ###### Components:
 - Today's tasks
 - Current task display
