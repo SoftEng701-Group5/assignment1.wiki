@@ -87,7 +87,7 @@ Boards:
 ###### Developers:
 |  Name  | Contributions  |
 | ------------ | ------------ |
-|  [Tessa Gush](https://github.com/TessaGush) | enter your contributions here  |
+|  [Tessa Gush](https://github.com/TessaGush) | Working on the styling and formatting for the columns in the TaskBoard.   |
 |  [Sarah Trenberth ](https://github.com/saaaaraaaah)| Enabled sorting of the tasks in the columns, css styling   |
 |  [Ingemar Watt  ](https://github.com/IngemarWatt)| Applying drag-and-drop functionality to task columns. Separated Task component into Task and BoardTask |
 |  [Harrison Warahi ](https://github.com/hwar042)| Inital page styling, added background image   |
