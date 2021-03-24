@@ -29,8 +29,8 @@ Our team split into the following subgroups to work on individual features:
 
 |  Name  | Contributions  |
 | ------------ | ------------ |
-|  [Jesse Zeng](https://github.com/jzen349) | Login page components & background |
-|  [Max Gurr ](https://github.com/Angstylemon)| Project setup, SignUp page components & background, signup/login functionality |
+|  [Jesse Zeng](https://github.com/jzen349) | Login page components & background, github issues |
+|  [Max Gurr ](https://github.com/Angstylemon)| Project setup, SignUp page components & background, signup/login functionality, commenting |
 
 ### Dashboard:
 ###### Components:
