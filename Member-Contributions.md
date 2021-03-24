@@ -84,7 +84,7 @@ Our team split into the following subgroups to work on individual features:
 ###### Developers:
 |  Name  | Contributions  |
 | ------------ | ------------ |
-|  [Jordyn Evans  ](https://github.com/jeva126) | enter your contributions here  |
+|  [Jordyn Evans  ](https://github.com/jeva126) | Peer programmed timer modal with Kenny Tang, integration with dashboard  |
 |  [Kenny Tang  ](https://github.com/kennyt12237)| <ul><li>Peer programmed the timer modal with Jordy Evans </li> <li>Worked on the timer portion of the timer modal: task name, timer, pause/stop, and resize</li></ul>|
 |  [Tushar Thakur ](https://github.com/thakurtushar02)| Styling, integration with dashboard   |
 |  [Yuno Oh ](https://github.com/yuno99825)|  Styling, integration with dashboard  |
