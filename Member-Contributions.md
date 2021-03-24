@@ -137,5 +137,5 @@ Boards:
 ###### Developers:
 |  Name  | Contributions  |
 | ------------ | ------------ |
-|  [ Lucas Gao](https://github.com/lucas2005gao) | <ul><li>Set up the Github Repository, Discord Channel and Google Drive</li><li>Set up Wiki Pages</li><li>Set up Prettier, ESLint and Github Actions CI pipeline</li></ul> |
+|  [ Lucas Gao](https://github.com/lucas2005gao) | <ul><li>Set up the Github Repository, Discord Channel and Google Drive</li><li>Set up Wiki Pages, Github Issue and PR templates</li><li>Set up Prettier, ESLint and Github Actions CI pipeline</li></ul> |
 |  [Daniel Dowling](https://github.com/DanielDowling999)| enter your contributions here |
