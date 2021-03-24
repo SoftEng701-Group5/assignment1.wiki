@@ -31,7 +31,7 @@ SignUp:
 ## Dashboard
 - Shows a list of today's tasks.
 - Clicking on a task from the "Today's tasks" list to view its relative information.
-- Using the "+" button to create new tasks
+- Using the "+" button to create a new task
 
 Adding New Task:
 - Using the "+" button that is present on multiple screens, the user can add a new task to the system
