@@ -15,11 +15,20 @@ SignUp:
 - On unsuccessful signup, an error alert is displayed
 - If any inputs are blank, user is notified through placeholder text in these inputs
 
-## Welcome Dashboard
+## Home Screen
+- Greets the user based on the time of day (e.g Good Morning when it's before 1200)
+- Shows today's tasks
+- Shows the time and date
+
+## Dashboard
 - placeholder
 
 ## Navigation Bar
-- placeholder
+- Contains the buttons/links to navigate through the app
+- The current page will have an orange box around the corresponding icon
+- The nav-bar scales with height
+- Contains the user profile image (no way to set it yet - maybe with Google) and when hovered on has the logout and user settings buttons
+- Currently only one nav-bar for desktop and does not hide on small/mobile devices
 
 ## Task List Board View
 - There are three columns on the board (Backlog, In Progress & Today's Tasks) where tasks are displayed
