@@ -5,4 +5,6 @@
 
 * [Application Features](https://github.com/SoftEng701-Group5/assignment1/wiki/Application-Features)
 
+* [Meeting Minutes](https://github.com/SoftEng701-Group5/assignment1/wiki/Meeting-Minutes)
+
 * [Member Contributions](https://github.com/SoftEng701-Group5/assignment1/wiki/Member-Contributions)
