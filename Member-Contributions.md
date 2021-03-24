@@ -42,7 +42,7 @@ Our team split into the following subgroups to work on individual features:
 |  [Tushar Thakur ](https://github.com/thakurtushar02)| Current task display, current task timer display, current task timer configuration panel, Today's tasks, functionality and styling of page  |
 |  [Xinyi Guo](https://github.com/xinyi98)| Today's tasks component   |
 
-### Homepage/Assets/Navigation:
+### Homepage/Assets/Navigation/Global components:
 ###### Homepage:
 - Friendly welcome block
 - Today's tasks
@@ -56,12 +56,14 @@ Our team split into the following subgroups to work on individual features:
 - Fonts
 - Shared styles
 - Homepage
+- Task
 
 ###### Developers:
 |  Name  | Contributions  |
 | ------------ | ------------ |
 |  [Francis Lee](https://github.com/M-Stable) | enter your contributions here  |
-|  [Tushar Thakur ](thakurtushar02)| enter your contributions here   |
+|  [Tushar Thakur ](https://github.com/thakurtushar02)| Project setup, global task component   |
+|  [Yuno Oh ](https://github.com/yuno99825)|  Project setup, global task component  |
 
 ### Timer Modal:
 ###### Components:
