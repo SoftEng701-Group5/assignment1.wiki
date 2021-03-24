@@ -1,7 +1,8 @@
 ## Login/Sign-up Feature
 Login:
-- Sign in with email and password (password is hidden)
+- Inputs for email and password (password is hidden)
 - Link to sign up page
+- Clicking login button sends inputs to firebase login method
 - On successful login, user is redirected to home page
 - On unsuccessful login, an "Invalid Login" alert is displayed
 - If any inputs are blank, user is notified through placeholder text in these inputs
@@ -9,6 +10,7 @@ Login:
 SignUp:
 - Sign up with name, email, password
 - Link to login page
+- Clicking signup button sends inputs to firebase signup method
 - On successful signup, user is redirected to login page
 - On unsuccessful signup, an error alert is displayed
 - If any inputs are blank, user is notified through placeholder text in these inputs
