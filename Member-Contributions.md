@@ -158,4 +158,4 @@ Boards:
 |  Name  | Contributions  |
 | ------------ | ------------ |
 |  [ Lucas Gao](https://github.com/lucas2005gao) | <ul><li>Set up the Github Repository, Discord Channel and Google Drive</li><li>Set up Wiki Pages, Github Issue and PR templates</li><li>Set up Prettier, ESLint, Github Actions CI pipeline and Github Pages as CD</li><li>Assisting other teams with debugging and Git</li></ul> |
-|  [Daniel Dowling](https://github.com/DanielDowling999)| <ul><li>Created RTL component tests for the buttons, tasks and timers</li><li>Created end-to-end tests in Cypress for the webapp</li><li>Added End-to-End tests to Github Actions CI pipeline</li>|
+|  [Daniel Dowling](https://github.com/DanielDowling999)| <ul><li>Created RTL/Jest component tests for the buttons, tasks and timers</li><li>Created end-to-end tests in Cypress for the webapp</li><li>Added End-to-End tests to Github Actions CI pipeline</li>|
