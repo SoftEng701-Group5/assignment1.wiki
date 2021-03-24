@@ -94,15 +94,14 @@ Our team split into the following subgroups to work on individual features:
 ###### Components
 Boards:
 - Backlog
+- In progress
 - Today's tasks
-- Todo
-- Week's tasks
-- Small user profile pic in the corner which brings up a dropdown option to log out when clicked
+- Navigation bar
 
 ###### Functionality
 - Add new tasks / sub tasks
 - Move tasks 
-- Edit tasks 
+- Sort tasks
 
 ###### Developers:
 |  Name  | Contributions  |
