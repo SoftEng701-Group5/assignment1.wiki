@@ -40,7 +40,8 @@ Adding New Task:
 
 Starting task (Timer):
 - Clicking the green "start" button to start the timer
-- The default setting for work interval and break interval is 25 minutes and 5 minutes respectively. This can be changed by clicking the setting button  
+- The default setting for work interval and break interval is 25 minutes and 5 minutes respectively. This can be modified by clicking the setting button 
+- Clicking the expand button to enter the fullscreen timer modal.
 
 
 ## Task List Board View
