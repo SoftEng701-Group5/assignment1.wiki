@@ -46,7 +46,7 @@ Starting task (Timer):
 - Each task can be checked to mark it done and expanded to display its subtasks
 - Tasks can be dragged within their column and across to the different columns
 - The columns can be sorted alphabetically or by date (oldest or newest first)
-- Users are able to add additional tasks  
+- Users are able to add additional tasks by clicking the "+" button at the bottom of the columns. 
 
 
 
