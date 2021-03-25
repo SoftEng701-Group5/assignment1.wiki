@@ -126,7 +126,7 @@ Boards:
 ###### Developers:
 |  Name  | Contributions  |
 | ------------ | ------------ |
-|  [Alexander Bell](https://github.com/brickahax64) | enter your contributions here |
+|  [Alexander Bell](https://github.com/brickahax64) | Applied CSS and styling to the component and persistence to new tasks along with input validation checking |
 |  [Gurpreet Singh  ](https://github.com/gsin387)| Created the modal component and the basic layout and function calls of the new task component + comments|
 
 ### Firebase + Demo:
