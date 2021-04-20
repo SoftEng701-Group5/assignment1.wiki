@@ -54,6 +54,10 @@ Stats:
 - On the pop-up, the user can set the name, label, description, start and end dates on the newly created task
 - The added task is automatically sent to firebase and is stored on the users account for future use
 
+## Adding new Goal:
+- On the bottom right of the dashboard page, the user can add a new goal to the system by clicking the "+" button
+- On the pop-up, the user can set the name, description and the date they want to achieve the goal by for the new goal
+- The added goal is automatically sent to firebase and is stored on the user's account for future use
 
 
   
