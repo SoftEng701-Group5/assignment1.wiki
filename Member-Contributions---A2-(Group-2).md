@@ -7,6 +7,7 @@ Our team distributed the following new features and bug fixes amongst our member
 * Goal setting
 * User settings pop-up
 * Subtasks
+* Stats
 
 ###### Developers:
 
@@ -16,6 +17,7 @@ Our team distributed the following new features and bug fixes amongst our member
 | [Gang Gao](https://github.com/ggao007) | Created a new music view page, added the music player in the music view page and added the task list in the music view page || [XinMing Yang](https://github.com/Chuppay)| Goal setting, Goal list, Goal setting modal|
 | [Daniel Yeom](https://github.com/danielyeom) | Subtasks, new subtask modal |
 | [XinMing Yang](https://github.com/Chuppay)| Goal setting, Goal setting modal|
+| [Denise Jarry](https://github.com/Denijar)| Stats for tasks completed and goals achieved|
 
 
 ### Small changes
