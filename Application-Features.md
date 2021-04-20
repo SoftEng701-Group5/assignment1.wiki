@@ -39,7 +39,7 @@ Starting task (Timer):
 - Clicking the expand button to enter the fullscreen timer modal
 
 Stats:
-- The stats panel will show the total number of tasks and user have completed, and goals they have achieved
+- The stats panel will show the total number of tasks completed and goals achieved by the user
 - The number changes when tasks and goals are checked off
 
 ## Task List Board View
