@@ -40,7 +40,7 @@ Our team distributed the following new features and bug fixes amongst our member
 ### Bug fixes
 
 * Add timer reset
-* Display correct tasks in Today column
+* Display correct tasks in Today's tasks column
 * Fix timer input padding
 * Close task board's sort by list on option selection/focus loss
 * Unselect task when navigating to home page
@@ -60,7 +60,7 @@ Our team distributed the following new features and bug fixes amongst our member
 |  [Raymond Chiu](https://github.com/raymondhonsumchiu)    | Fix Timer input padding, Validate number-only input in timer (+ warnings with invalid inputs) |
 | [Daniel Yeom](https://github.com/danielyeom) | View subtasks in home page |
 | [Jenna Kumar](https://github.com/Jennak21l) | Make descriptions and sub-tasks scrollable |
-
+| [Michael Pham](https://github.com/) | Display correct tasks in Today's tasks column |
 
 ### Non-code contributions
 
