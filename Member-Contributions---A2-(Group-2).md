@@ -42,12 +42,13 @@ Our team distributed the following new features and bug fixes amongst our member
 * Add new tasks to task list without reload
 * Add error handling for illegal timer inputs
 * Make naming of task descriptions consistent
+* Submitting login form with 'Enter' key
 
 ###### Developers:
 
 |  Name  | Contributions  |
 | ------------ | ------------ |
-|  This person | Did this thing |
+|  [Jonathan Thamrin](https://github.com/jonathan-thamrin) | Submitting login form with 'Enter' key |
 
 
 ### Non-code contributions
