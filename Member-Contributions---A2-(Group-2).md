@@ -14,12 +14,13 @@ Our team distributed the following new features and bug fixes amongst our member
 |  Name  | Contributions  |
 | ------------ | ------------ |
 |  [Di Kun Ong](https://github.com/dikunong) | User settings modal, refactored navbar hover component |
-| [Gang Gao](https://github.com/ggao007) | Created a new music view page, added the music player in the music view page and added the task list in the music view page || [XinMing Yang](https://github.com/Chuppay)| Goal setting, Goal list, Goal setting modal|
+| [Gang Gao](https://github.com/ggao007) | Created a new music view page, added the music player in the music view page and added the task list in the music view page || [XinMing Yang](https://github.com/Chuppay)| Goal setting, Goal list, Goal setting modal| 
 | [Daniel Yeom](https://github.com/danielyeom) | Subtasks, new subtask modal |
 | [XinMing Yang](https://github.com/Chuppay)| Goal setting, Goal setting modal|
 | [Denise Jarry](https://github.com/Denijar)| Stats for tasks completed and goals achieved|
 | [Joel Shin](https://github.com/jshi213) | Made tasks editable from every task view |
 | [Rui Yang](https://github.com/LincRui)| Create a forgot password link, add a password modification function|
+| [Sannan Hafeez](https://github.com/sannan06) | Dark and light mode switching |
 
 
 ### Small changes
