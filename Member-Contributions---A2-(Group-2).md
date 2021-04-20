@@ -19,6 +19,7 @@ Our team distributed the following new features and bug fixes amongst our member
 | [XinMing Yang](https://github.com/Chuppay)| Goal setting, Goal setting modal|
 | [Denise Jarry](https://github.com/Denijar)| Stats for tasks completed and goals achieved|
 | [Joel Shin](https://github.com/jshi213) | Made tasks editable from every task view |
+| [Rui Yang](https://github.com/LincRui)| Create a forgot password link, add a password modification function|
 
 
 ### Small changes
