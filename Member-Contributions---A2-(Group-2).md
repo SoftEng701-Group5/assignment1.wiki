@@ -58,6 +58,7 @@ Our team distributed the following new features and bug fixes amongst our member
 * Submitting login form with 'Enter' key
 * Updated position and sizing of button in board view
 * Disable Multiple overlapping login and signup attempts
+* Fixed integration tests
 
 ###### Developers:
 
@@ -73,6 +74,7 @@ Our team distributed the following new features and bug fixes amongst our member
 | [Joel Shin](https://github.com/jshi213) | Add reset button to timer |
 | [Steven Ho](https://github.com/kcho9906) | Updated position and sizing for add button in board view |
 | [Henderikus Parekowhai](https://github.com/HenderikusP) | Disable Multiple overlapping login and signup attempts |
+| [Pranavan Kailainathan](https://github.com/Pranavan10)| Fixed integration tests |
 
 ### Non-code contributions
 
