@@ -78,3 +78,4 @@ Our team distributed the following new features and bug fixes amongst our member
 | ------------ | ------------ |
 |  [Di Kun Ong](https://github.com/dikunong) | Wiki pages for A2 documentation, preparation and presentation of demo |
 |  [Denise Jarry](https://github.com/Denijar) | Preparing meeting minutes and running meetings, preparation and presentation of demo |
+| [Steven Ho](https://github.com/kcho9906) | Pair programming and helping peers with issues, reviewing pull requests |
