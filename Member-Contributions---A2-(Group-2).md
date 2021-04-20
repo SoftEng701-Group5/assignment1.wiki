@@ -33,6 +33,7 @@ Our team distributed the following new features and bug fixes amongst our member
 | [Kenneth Zhu](https://github.com/kzhu904) | Adding in the saving the state for the task |
 | [XinMing Yang](https://github.com/Chuppay) | Sorting dropdown styling| 
 | [Vishnu Koilkandadai](https://github.com/vkoil) | Useful feedback responses for login and signup failures |
+| [Jenna Kumar](https://github.com/Jennak21l) | Ability to edit descriptions/notes for task |
 
 ### Bug fixes
 
@@ -56,6 +57,7 @@ Our team distributed the following new features and bug fixes amongst our member
 |  [Jonathan Thamrin](https://github.com/jonathan-thamrin) | Submitting login form with 'Enter' key |
 |  [Raymond Chiu](https://github.com/raymondhonsumchiu)    | Fix Timer input padding, Validate number-only input in timer (+ warnings with invalid inputs) |
 | [Daniel Yeom](https://github.com/danielyeom) | View subtasks in home page |
+| [Jenna Kumar](https://github.com/Jennak21l) | Make descriptions and sub-tasks scrollable |
 
 
 ### Non-code contributions
