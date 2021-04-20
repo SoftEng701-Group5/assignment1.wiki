@@ -60,7 +60,8 @@ Our team distributed the following new features and bug fixes amongst our member
 |  [Raymond Chiu](https://github.com/raymondhonsumchiu)    | Fix Timer input padding, Validate number-only input in timer (+ warnings with invalid inputs) |
 | [Daniel Yeom](https://github.com/danielyeom) | View subtasks in home page |
 | [Jenna Kumar](https://github.com/Jennak21l) | Make descriptions and sub-tasks scrollable |
-| [Michael Pham](https://github.com/mikeFam) | Display correct tasks in Today's tasks column |
+| [Michael Pham](https://github.com/) | Display correct tasks in Today's tasks column |
+| [Denise Jarry](https://github.com/Denijar) | Add new task to task list without needing to reload |
 
 ### Non-code contributions
 
