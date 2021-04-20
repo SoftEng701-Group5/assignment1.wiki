@@ -57,6 +57,7 @@ Our team distributed the following new features and bug fixes amongst our member
 * Make naming of task descriptions consistent
 * Submitting login form with 'Enter' key
 * Updated position and sizing of button in board view
+* Disable Multiple overlapping login and signup attempts
 
 ###### Developers:
 
@@ -71,6 +72,7 @@ Our team distributed the following new features and bug fixes amongst our member
 | [Tommy Shi](https://github.com/tommyshi55) | Close task board's sort by list on option selection/focus loss |
 | [Joel Shin](https://github.com/jshi213) | Add reset button to timer |
 | [Steven Ho](https://github.com/kcho9906) | Updated position and sizing for add button in board view |
+| [Henderikus Parekowhai](https://github.com/HenderikusP) | Disable Multiple overlapping login and signup attempts |
 
 ### Non-code contributions
 
