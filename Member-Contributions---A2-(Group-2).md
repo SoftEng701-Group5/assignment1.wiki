@@ -62,6 +62,7 @@ Our team distributed the following new features and bug fixes amongst our member
 | [Jenna Kumar](https://github.com/Jennak21l) | Make descriptions and sub-tasks scrollable |
 | [Michael Pham](https://github.com/) | Display correct tasks in Today's tasks column |
 | [Denise Jarry](https://github.com/Denijar) | Add new task to task list without needing to reload |
+| [Tommy Shi](https://github.com/tommyshi55) | Close task board's sort by list on option selection/focus loss |
 
 ### Non-code contributions
 
