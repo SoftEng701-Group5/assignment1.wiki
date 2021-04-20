@@ -24,6 +24,7 @@ Our team distributed the following new features and bug fixes amongst our member
 * Updated login screen
 * Saving task checked state
 * Sorting dropdown styling
+* Feedback for login and signup failures
 
 ###### Developers:
 
@@ -31,6 +32,7 @@ Our team distributed the following new features and bug fixes amongst our member
 | ------------ | ------------ |
 | [Kenneth Zhu](https://github.com/kzhu904) | Adding in the saving the state for the task |
 | [XinMing Yang](https://github.com/Chuppay) | Sorting dropdown styling| 
+| [Vishnu Koilkandadai](https://github.com/vkoil) | Useful feedback responses for login and signup failures |
 
 ### Bug fixes
 
