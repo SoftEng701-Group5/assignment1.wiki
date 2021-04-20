@@ -13,7 +13,7 @@ Our team distributed the following new features and bug fixes amongst our member
 |  Name  | Contributions  |
 | ------------ | ------------ |
 |  [Di Kun Ong](https://github.com/dikunong) | User settings modal, refactored navbar hover component |
-| [Kenneth Zhu](https://github.com/kzhu904) | Adding in the saving the state for the task |
+
 
 
 ### Small changes
@@ -27,7 +27,7 @@ Our team distributed the following new features and bug fixes amongst our member
 
 |  Name  | Contributions  |
 | ------------ | ------------ |
-|  This person | Did this thing |
+| [Kenneth Zhu](https://github.com/kzhu904) | Adding in the saving the state for the task |
 
 ### Bug fixes
 
