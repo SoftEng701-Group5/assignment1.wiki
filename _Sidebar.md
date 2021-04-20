@@ -7,4 +7,6 @@
 
 * [Meeting Minutes](https://github.com/SoftEng701-Group5/assignment1/wiki/Meeting-Minutes)
 
-* [Member Contributions](https://github.com/SoftEng701-Group5/assignment1/wiki/Member-Contributions)
+* [Member Contributions (A1)](https://github.com/SoftEng701-Group5/assignment1/wiki/Member-Contributions)
+
+* [Member Contributions (A2)](https://github.com/SoftEng701-Group5/assignment1/wiki/Member-Contributions---A2-(Group-2))
