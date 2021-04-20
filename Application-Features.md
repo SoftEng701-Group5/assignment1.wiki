@@ -4,7 +4,7 @@ Login:
 - Link to sign up page
 - Clicking the login button sends inputs to firebase login method
 - On successful login, the user is redirected to the home page
-- On unsuccessful login, an "Invalid Login" alert is displayed
+- On unsuccessful login, an alert is displayed informing the user that either the email or password is invalid.
 - If any inputs are blank, the user will be notified through placeholder text in these inputs
 
 SignUp:
@@ -12,7 +12,7 @@ SignUp:
 - Link to login page
 - Clicking signup button sends inputs to firebase signup method
 - On successful signup, user is redirected to login page
-- On unsuccessful signup, an error alert is displayed
+- On unsuccessful signup, an error alert is displayed indicating the reason as to why the Firebase authentication has failed
 - If any inputs are blank, user is notified through placeholder text in these inputs
 
 ## Navigation Bar
