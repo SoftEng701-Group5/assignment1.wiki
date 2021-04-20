@@ -30,6 +30,7 @@ Our team distributed the following new features and bug fixes amongst our member
 * Saving task checked state
 * Sorting dropdown styling
 * Feedback for login and signup failures
+* Added enter hotkey 
 
 ###### Developers:
 
@@ -39,6 +40,7 @@ Our team distributed the following new features and bug fixes amongst our member
 | [XinMing Yang](https://github.com/Chuppay) | Sorting dropdown styling| 
 | [Vishnu Koilkandadai](https://github.com/vkoil) | Useful feedback responses for login and signup failures |
 | [Jenna Kumar](https://github.com/Jennak21l) | Ability to edit descriptions/notes for a task |
+| [Steven Ho](https://github.com/kcho9906) | Added enter hotkey to add new tasks |
 
 ### Bug fixes
 
@@ -54,6 +56,7 @@ Our team distributed the following new features and bug fixes amongst our member
 * Add error handling for illegal timer inputs
 * Make naming of task descriptions consistent
 * Submitting login form with 'Enter' key
+* Updated position and sizing of button in board view
 
 ###### Developers:
 
@@ -67,6 +70,7 @@ Our team distributed the following new features and bug fixes amongst our member
 | [Denise Jarry](https://github.com/Denijar) | Add new task to task list without needing to reload |
 | [Tommy Shi](https://github.com/tommyshi55) | Close task board's sort by list on option selection/focus loss |
 | [Joel Shin](https://github.com/jshi213) | Add reset button to timer |
+| [Steven Ho](https://github.com/kcho9906) | Updated position and sizing for add button in board view |
 
 ### Non-code contributions
 
