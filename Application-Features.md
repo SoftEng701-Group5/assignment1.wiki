@@ -38,6 +38,10 @@ Starting task (Timer):
 - The default setting for work interval and break interval is 25 minutes and 5 minutes respectively. This can be modified by clicking the setting button 
 - Clicking the expand button to enter the fullscreen timer modal
 
+Stats:
+- The stats panel will show the total number of tasks and user have completed, and goals they have achieved
+- The number changes when tasks and goals are checked off
+
 ## Task List Board View
 - There are three columns on the board (Backlog, In Progress & Today's Tasks) where tasks are displayed
 - Each task can be checked to mark it's done and expanded to display its subtasks
