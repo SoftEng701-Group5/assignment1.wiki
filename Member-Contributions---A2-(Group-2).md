@@ -53,6 +53,7 @@ Our team distributed the following new features and bug fixes amongst our member
 | ------------ | ------------ |
 |  [Jonathan Thamrin](https://github.com/jonathan-thamrin) | Submitting login form with 'Enter' key |
 |  [Raymond Chiu](https://github.com/raymondhonsumchiu)    | Fix Timer input padding, Validate number-only input in timer (+ warnings with invalid inputs) |
+| [Daniel Yeom](https://github.com/danielyeom) | View subtasks in home page |
 
 
 ### Non-code contributions
