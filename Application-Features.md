@@ -53,6 +53,7 @@ Stats:
 - Using the "+" button that is present on multiple screens, the user can add a new task to the system
 - On the pop-up, the user can set the name, label, description, start and end dates on the newly created task
 - The added task is automatically sent to firebase and is stored on the users account for future use
+- Tasks may be edited with the edit button on the tasks, which will open a pop-up to reset the task attributes
 
 ## Adding New Subtask:
 - In the subtask drop down of a task, the user can click the "+" button to add a new subtask to the task
