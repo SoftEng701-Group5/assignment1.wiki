@@ -14,7 +14,7 @@ Our team distributed the following new features and bug fixes amongst our member
 | ------------ | ------------ |
 |  [Di Kun Ong](https://github.com/dikunong) | User settings modal, refactored navbar hover component |
 | [GangGao](https://github.com/ggao007) | Add the music player in the music view page and add the task list in the music view page |
-
+| [XinMing Yang](https://github.com/Chuppay)| Goal setting, Goal setting modal|
 
 
 ### Small changes
@@ -29,6 +29,7 @@ Our team distributed the following new features and bug fixes amongst our member
 |  Name  | Contributions  |
 | ------------ | ------------ |
 | [Kenneth Zhu](https://github.com/kzhu904) | Adding in the saving the state for the task |
+| [XinMing Yang](https://github.com/Chuppay) | Sorting dropdown styling| 
 
 ### Bug fixes
 
