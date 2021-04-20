@@ -13,6 +13,7 @@ Our team distributed the following new features and bug fixes amongst our member
 |  Name  | Contributions  |
 | ------------ | ------------ |
 |  [Di Kun Ong](https://github.com/dikunong) | User settings modal, refactored navbar hover component |
+| [GangGao](https://github.com/ggao007) | Add the music player in the music view page and add the task list in the music view page |
 
 
 
