@@ -12,7 +12,7 @@ Our team distributed the following new features and bug fixes amongst our member
 
 |  Name  | Contributions  |
 | ------------ | ------------ |
-|  [Di Kun Ong](https://github.com/dikunong) | User settings modal, refactored navbar hover component, wiki pages for A2 documentation, preparation and presentation of demo |
+|  [Di Kun Ong](https://github.com/dikunong) | User settings modal, refactored navbar hover component |
 
 
 ### Small changes
@@ -47,3 +47,10 @@ Our team distributed the following new features and bug fixes amongst our member
 |  Name  | Contributions  |
 | ------------ | ------------ |
 |  This person | Did this thing |
+
+
+### Non-code contributions
+
+|  Name  | Contributions  |
+| ------------ | ------------ |
+|  [Di Kun Ong](https://github.com/dikunong) | Wiki pages for A2 documentation, preparation and presentation of demo |
