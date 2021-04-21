@@ -76,7 +76,7 @@ Our team distributed the following new features and bug fixes amongst our member
 | [Steven Ho](https://github.com/kcho9906) | Updated position and sizing for add button in board view |
 | [Henderikus Parekowhai](https://github.com/HenderikusP) | Disable Multiple overlapping login and signup attempts |
 | [Pranavan Kailainathan](https://github.com/Pranavan10)| Fixed integration tests |
-| [Zichun Lin](https://github.com/bbqnvd)| Fixed timer breaks with wrong input,Unselect task if not in Dashboard |
+| [Zichun Lin](https://github.com/bbqnvd)| Fixed timer breaks with wrong input, Unselect task if not in Dashboard |
 
 ### Non-code contributions
 
