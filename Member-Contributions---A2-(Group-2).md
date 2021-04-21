@@ -41,6 +41,7 @@ Our team distributed the following new features and bug fixes amongst our member
 | [Vishnu Koilkandadai](https://github.com/vkoil) | Useful feedback responses for login and signup failures |
 | [Jenna Kumar](https://github.com/Jennak21l) | Ability to edit descriptions/notes for a task |
 | [Steven Ho](https://github.com/kcho9906) | Added enter hotkey to add new tasks |
+| [Jigao Zeng](https://github.com/Jigao-Zeng)| Consistent naming the "description" and "notes" |
 
 ### Bug fixes
 
@@ -61,6 +62,8 @@ Our team distributed the following new features and bug fixes amongst our member
 * Fixed integration tests
 * Fixed timer breaks with wrong input
 * Unselect task if not in Dashboard
+* Make naming of "Notes" and "Description" consistent
+
 ###### Developers:
 
 |  Name  | Contributions  |
@@ -77,6 +80,7 @@ Our team distributed the following new features and bug fixes amongst our member
 | [Henderikus Parekowhai](https://github.com/HenderikusP) | Disable Multiple overlapping login and signup attempts |
 | [Pranavan Kailainathan](https://github.com/Pranavan10)| Fixed integration tests |
 | [Zichun Lin](https://github.com/bbqnvd)| Fixed timer breaks with wrong input, Unselect task if not in Dashboard |
+
 
 ### Non-code contributions
 
