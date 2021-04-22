@@ -21,7 +21,7 @@ Our team distributed the following new features and bug fixes amongst our member
 | [Joel Shin](https://github.com/jshi213) | Made tasks editable from every task view |
 | [Rui Yang](https://github.com/LincRui)| Create a forgot password link, add a password modification function|
 | [Sannan Hafeez](https://github.com/sannan06) | Dark and light mode switching |
-| [Jigao Zeng](https://github.com/Jigao-Zeng) | Tried implementing google sign-in feature but it introduces bug so didn't complete|
+| [Jigao Zeng](https://github.com/Jigao-Zeng) | Tried implementing google sign-in feature but it introduces bug so didn't merge|
 
 
 ### Small changes
